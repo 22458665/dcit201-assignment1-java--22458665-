@@ -1,4 +1,4 @@
-// Name: Nana Kwame Owusu-Forfie, 22458665, Question 1 (Encapsulation)
+//  Nana Kwame Owusu-Forfie, 22458665, Question 1 (Encapsulation)
 
 public class MoMoWallet {
 
