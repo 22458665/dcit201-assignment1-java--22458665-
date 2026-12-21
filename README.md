@@ -82,7 +82,25 @@ How transactions are counted:
  Output
 
 ```
-PASTE THE FULL OUTPUT OF `java VehicleTest` HERE
+Trotro
+  Reg: GR-1234-24 | Capacity: 15 | Route: Circle-Madina
+  Fare for 20 km: GHS 21.00
+
+Taxi
+  Reg: GT-5678-24 | Capacity: 4 | A/C: Yes
+  Fare for 20 km: GHS 48.00
+
+Taxi
+  Reg: GT-9999-24 | Capacity: 4 | A/C: No
+  Fare for 20 km: GHS 40.00
+
+IntercityBus
+  Reg: AS-9012-24 | Capacity: 60 | Company: STC
+  Fare for 20 km: GHS 80.00
+
+VipBus
+  Reg: AS-3456-24 | Capacity: 45 | Company: VIP Jeoun | Wi-Fi: Yes
+  Fare for 20 km: GHS 120.00
 ```
 
 Class hierarchy
@@ -109,7 +127,11 @@ public String getRegistrationNumber() {
 The compiler gave this error:
 
 ```
-PASTE YOUR OWN COMPILER ERROR HERE
+Taxi.java:29: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber() {
+                  ^
+  overridden method is final
+1 error
 ```
 
 Explanation:
