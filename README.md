@@ -144,7 +144,27 @@ Explanation:
 ### Output
 
 ```
-PASTE THE FULL OUTPUT OF `java PayrollTest` HERE
+--- Staff ---
+E001 | Nana Owusu   | Salaried | GHS 3000.00
+H001 | Serwah Akoto | Hourly | GHS 2850.00
+C001 | Yaw Darko    | Commission | GHS 4500.00
+I001 | Diamond Blazi | Intern | GHS 1200.00
+
+Total payroll: GHS 11550.00
+
+--- Bonus for Yaw Darko ---
+Default (10%): GHS 450.00
+Custom (15%):  GHS 675.00
+
+--- describe() ---
+Nana Owusu is on a fixed amount
+Serwah Akoto worked 180.0 hours
+Yaw Darko sold GHS 50000.00
+Diamond Blazi is on a fixed amount
+
+--- Hourly boundary checks ---
+T001 | Test A | Hourly | GHS 2400.00
+T002 | Test B | Hourly | GHS 1500.00
 ```
 
 
@@ -161,11 +181,26 @@ The array type only decides which methods can be called, so the code can call `g
 
  Question 4: Abstraction (Student Notification Service)
 
-### Output
+Output
 
 ```
-PASTE THE FULL OUTPUT OF `java NotificationTest` HERE
-```
+--- sendAll() ---
+[SMS] To: 0241234567 | "Exam timetable is out. Check t..." | Cost: GHS 0.05
+FAILED: invalid SMS recipient: 12345
+[SMS] To: 0201234567 | "Reminder: Reminder: Reminder: ..." | Cost: GHS 0.15
+[SMS] To: 0551234567 | "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..." | Cost: GHS 0.05
+[Email] To: ama@university.edu.gh | "Your fee statement is attached..." | Cost: GHS 0.00
+FAILED: invalid Email recipient: kofi.university.edu.gh
+[Push] To: tok_a1b2c3d4e5f6 | "Library closes at 9pm today." | Cost: GHS 0.00
+FAILED: invalid Push recipient: tok_123
+
+Total cost of valid notifications: GHS 0.25
+
+--- scheduleAll() ---
+SMS to 0241234567 scheduled for 2026-12-21 08:00
+SMS to 0201234567 scheduled for 2026-12-21 08:00
+SMS to 0551234567 scheduled for 2026-12-21 08:00
+Email to ama@university.edu.gh scheduled for 2026-12-21 08:00
 
  Trying `new Notification(...)`
 
@@ -178,7 +213,10 @@ Notification n = new Notification("0241234567", "Hello");
 The compiler gave this error:
 
 ```
-PASTE YOUR OWN COMPILER ERROR HERE
+NotificationTest.java:5: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("0241234567", "Hello");
+                         ^
+1 error
 ```
 
 Explanation:
